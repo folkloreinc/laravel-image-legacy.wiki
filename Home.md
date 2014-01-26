@@ -1,6 +1,6 @@
 ### Documentation
 
-* Installation
+* [Installation](Installation)
 * Configuration options
 * URL based usage
 * Usage
