@@ -1,1 +1,1 @@
-Welcome to the image wiki!
+# Documentation
