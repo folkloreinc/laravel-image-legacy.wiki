@@ -12,4 +12,4 @@
 
 #### API documentation
 * [Image](Image-reference)
-* [image.js](Javascript-reference)
+* [image.js](Image.js-reference)
