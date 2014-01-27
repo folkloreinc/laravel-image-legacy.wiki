@@ -11,5 +11,5 @@
 * [Custom Filters](Custom-Filters)
 
 #### API documentation
-* Image
-* image.js
+* [Image](Image-reference)
+* [image.js](Javascript-reference)
