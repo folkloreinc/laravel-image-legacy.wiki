@@ -1,7 +1,7 @@
 You can create custom filters to group multiple manipulations in a single filter. Filters can be defined in the `app/start/global.php` file to ensure they are defined before any route is being executed.
 
 ```php
-Image::filter('thumbnail',function($image,&$options)
+Image::filter('thumbnail',function($image)
 {
 	$thumbnail = $image->thumbnail(new Box(100,100));
 	$thumbnail->effects()->grayscale();
