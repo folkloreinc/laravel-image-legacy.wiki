@@ -2,5 +2,8 @@
 
 * [Installation](Installation)
 * Configuration options
+
+#### Usage
 * URL based usage
-* Usage
+* Image facade
+* Custom Filters
