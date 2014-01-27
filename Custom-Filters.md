@@ -3,9 +3,9 @@ You can create custom filters to group multiple manipulations in a single filter
 ```php
 Image::filter('thumbnail',function($image,&$options)
 {
-	return $image->thumbnail(new Box(100,100))
-					->effects()
-					->grayscale();
+	$thumbnail = $image->thumbnail(new Box(100,100));
+	$thumbnail->effects()->grayscale();
+	return $thumbnail;
 });
 ```
 
