@@ -2,7 +2,7 @@
 
 #### Installation
 * [Installation](Installation)
-* Configuration options
+* [Configuration options](Configuration-options)
 
 #### Usage
 * [Getting started](Getting-started)
@@ -11,6 +11,5 @@
 * [Custom Filters](Custom-Filters)
 
 #### API documentation
-* Configuration options
 * Image
 * image.js
