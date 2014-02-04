@@ -1,4 +1,4 @@
-### Documentation
+> Work in progress...
 
 #### Installation
 * [Installation](Installation)
