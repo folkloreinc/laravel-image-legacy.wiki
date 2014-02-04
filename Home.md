@@ -7,7 +7,7 @@
 #### Usage
 * [Getting started](Getting-started)
 * [URL based](URL-based)
-* [Programmatically](Programmatically)
+* [Image facade](Image-facade)
 * [Custom Filters](Custom-Filters)
 
 #### API documentation
