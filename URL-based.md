@@ -1,0 +1,1 @@
+This package can serve images and apply filters by passing parameters directly in the url.
