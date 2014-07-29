@@ -6,7 +6,7 @@ Here is a list of all possible options:
 | ------------- |:-------------:|:--------:| ----------- |
 | driver        | `'gd'` or`'imagick'` or `'gmagick'` | `'gd'` | The driver that should be used by the Imagine library to manipulate the images. |
 | host | string | `''` | The http host where the image are served. Used by the Image::url() method to generate the right URL. |
-| src_dirs | array | `array(public_path())` | A list a directories to look for images |
+| src_dirs | array | `array(public_path())` | A list of directories to look for images |
 | url_parameter | string | `'-image({options})'` | The URL parameter that will be appended to your image filename containing all the options for image manipulation. You have to put {options} where you want options to be placed. Keep in mind that this parameter is used in an url so all characters should be URL safe. |
 | url_parameter_separator | string | `'-'` | The URL parameter separator is used to build the parameters string that will replace {options} in url_parameter |
 | serve_image | boolean | `true` | If true, a route will automatically be added to catch request to image containing the URL parameter above. |
