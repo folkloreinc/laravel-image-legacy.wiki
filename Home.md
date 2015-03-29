@@ -9,9 +9,8 @@
 #### Usage
 * [Getting started](Getting-started)
 * [URL based](URL-based)
-* [Image facade](Image-facade)
 * [Custom Filters](Custom-Filters)
 
 #### API documentation
-* [Image](Image-reference)
+* [Image facade](Image-facade)
 * [image.js](Image.js-reference)
