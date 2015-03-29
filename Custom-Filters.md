@@ -30,6 +30,8 @@ Or by using the method to generate an URL
 Image::url('/uploads/photo.jpg',array('thumbnail'));
 ```
 
-If you enable `serve_custom_filters_only` option, the following won't work. In that case, you should only use custom filters.
+If you enable `serve_custom_filters_only` option, the following won't work.
 
     /uploads/photo-image(300x300).jpg
+
+Enabling this option, will force you to use custom filters only
