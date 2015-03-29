@@ -1,6 +1,6 @@
 ## Methods
 
-#### Image::url( `$url`, `$width`, `$height`, `$params` )<br/>Image::url( `$url`, `$params` )
+#### `Image::url( $url, $width, $height, $params )`<br/>`Image::url( $url, $params )`
 
 Generate an URL with image parameters.
 
@@ -15,7 +15,7 @@ Generate an URL with image parameters.
 
 --
 
-#### Image::make( `$path`, `$params` )
+#### `Image::make( $path, $params )`
 
 Create an Image instance and apply the parameters
 
@@ -24,7 +24,7 @@ Create an Image instance and apply the parameters
 
 --
 
-#### Image::serve( `$url`, `$config` )
+#### `Image::serve( $url, $config )`
 
 Create an Image instance and apply the parameters
 
@@ -37,9 +37,12 @@ Create an Image instance and apply the parameters
 
 --
 
-#### Image::parse( `$url` )
+#### `Image::parse( $url )`
 
 Parse an URL and get the original path of the image and the parameters.
 
 ##### Arguments
-- `$url` : The url of an image containing parameters.
+- `$url` : The url of an image containing parameters
+
+##### Return value
+`(array)` An array containing the original `path` of the image and manipulation `options`
