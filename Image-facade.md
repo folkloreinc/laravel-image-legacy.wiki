@@ -1,4 +1,4 @@
-# Methods
+## Methods
 
 #### Image::url( `$url`, `$width`, `$height`, `$params` )<br/>Image::url( `$url`, `$params` )
 
