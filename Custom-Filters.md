@@ -1,5 +1,16 @@
-You can create custom filters to group multiple manipulations in a single filter. Filters can be defined in the `app/start/global.php` file to ensure they are defined before any route is being executed.
+You can create custom filters to group multiple manipulations in a single filter. Filters can be defined in the `boot` method of a service provider, either in the AppServiceProvider or you can create a new ImageServiceProvider. It is generally a good idea to use custom filters for the different dimensions you have on a website and enable the `serve_custom_filters_only` option so it will only be possible to use those filters in url. This way you can prevent a user from creating unwanted images by changing the size in the url. 
 
+Using an array of options
+```php
+Image::filter('thumbnail', array(
+	'width' => 100,
+	'height' => 100,
+	'crop' => true,
+	'grayscale' => true
+));
+```
+
+Or using a closure and manipulating the Imagine object directly
 ```php
 Image::filter('thumbnail',function($image)
 {
