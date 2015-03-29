@@ -1,7 +1,5 @@
 ### Documentation
 
-> Work in progress...
-
 #### Installation
 * [Installation](Installation)
 * [Configuration options](Configuration-options)
