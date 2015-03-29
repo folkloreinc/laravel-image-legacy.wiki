@@ -29,3 +29,7 @@ Or by using the method to generate an URL
 ```php
 Image::url('/uploads/photo.jpg',array('thumbnail'));
 ```
+
+If you enable `serve_custom_filters_only` option, the following won't work. In that case, you should only use custom filters.
+
+    /uploads/photo-image(300x300).jpg
