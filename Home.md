@@ -7,6 +7,7 @@
 #### Usage
 * [Getting started](Getting-started)
 * [URL based](URL-based)
+* [Image Filters](Image-filters)
 * [Custom Filters](Custom-Filters)
 
 #### API documentation
