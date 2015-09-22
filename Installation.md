@@ -73,7 +73,7 @@ app/config/image.php
 ```json
 {
 	"require": {
-		"folklore/image": "dev-master"
+		"folklore/image": "0.1.*"
 	}
 }
 ```
